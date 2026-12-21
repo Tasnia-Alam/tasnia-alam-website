@@ -431,3 +431,122 @@ a:focus-visible {
     }
 
 }
+/* TIMELESS ACADEMIC - LUXURY EDITION */
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.navbar {
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+
+.logo {
+    letter-spacing: 1px;
+}
+
+.hero {
+    background: linear-gradient(
+        125deg,
+        #192F3D,
+        #233F50,
+        #345567
+    );
+    color: #F5EFE7;
+}
+
+.hero h1 {
+    color: #F5EFE7;
+    letter-spacing: -2px;
+}
+
+.hero h2 {
+    color: #E4B29A;
+    font-style: italic;
+}
+
+.hero .eyebrow {
+    color: #E4B29A;
+}
+
+.hero .intro {
+    color: #E8E4DF;
+    line-height: 1.9;
+}
+
+.hero-photo {
+    border: 1px solid #D5A58C;
+    box-shadow: 0 15px 50px #00000025;
+}
+
+.hero .primary {
+    background: #F5EFE7;
+    color: #233F50;
+    border-color: #F5EFE7;
+}
+
+.hero .primary:hover {
+    background: #E4B29A;
+    border-color: #E4B29A;
+}
+
+.hero .secondary {
+    color: #F5EFE7;
+    border-color: #E4B29A;
+}
+
+.hero .secondary:hover {
+    background: #F5EFE7;
+    color: #233F50;
+}
+
+.btn {
+    border-radius: 6px;
+    letter-spacing: 0.5px;
+}
+
+.section h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 3px;
+    background: #BA8065;
+    margin-top: 14px;
+}
+
+.info-card {
+    border-radius: 10px;
+    box-shadow: 0 6px 25px #233F5010;
+    padding: 36px;
+}
+
+.info-card h3 {
+    line-height: 1.4;
+}
+
+.info-card:hover {
+    box-shadow: 0 12px 30px #233F5020;
+}
+
+.contact-section h2::after {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+footer {
+    letter-spacing: 0.5px;
+    padding: 30px;
+}
+
+@media (max-width: 480px) {
+
+    .info-card {
+        padding: 24px;
+    }
+
+    .hero h1 {
+        letter-spacing: -1px;
+    }
+
+}
