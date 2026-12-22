@@ -734,3 +734,14 @@ button:hover, .btn:hover {
         grid-template-columns: 1fr;
     }
 }
+/* Smooth internal navigation */
+
+#teaching-portfolio {
+    scroll-margin-top: 110px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
