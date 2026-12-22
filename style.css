@@ -668,3 +668,40 @@ button:hover, .btn:hover {
         padding-bottom: 60px;
     }
 }
+/* Teaching experience timeline */
+
+.teaching-timeline {
+    border-left: 3px solid #B18168;
+    padding-left: 30px;
+    margin-left: 12px;
+    max-width: 1000px;
+    display: grid;
+    gap: 30px;
+}
+
+.timeline-card {
+    position: relative;
+    padding: 30px;
+}
+
+.timeline-card::before {
+    content: "";
+    position: absolute;
+    left: -42px;
+    top: 28px;
+    width: 20px;
+    height: 20px;
+    background: #233F50;
+    border: 3px solid #F5EFE7;
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px #B18168;
+}
+
+.timeline-location {
+    color: #93634E;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
