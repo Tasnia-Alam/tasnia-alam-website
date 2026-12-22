@@ -571,3 +571,24 @@ button:hover, .btn:hover {
         transform: none;
     }
 }
+/* Academic card hover effects */
+
+.info-card {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(25, 47, 61, 0.15);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .info-card {
+        transition: none;
+    }
+
+    .info-card:hover {
+        transform: none;
+    }
+}
