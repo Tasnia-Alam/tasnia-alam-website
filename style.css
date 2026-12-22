@@ -592,3 +592,20 @@ button:hover, .btn:hover {
         transform: none;
     }
 }
+/* Research collaboration button */
+
+.collaboration-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 28px;
+    background: #F5EFE7;
+    color: #233F50;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.collaboration-btn:hover {
+    background: #E8C2AA;
+    color: #233F50;
+}
