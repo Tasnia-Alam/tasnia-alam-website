@@ -67,3 +67,41 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
+// Smooth scrolling animations
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    const sections = document.querySelectorAll("section");
+
+    const observer = new IntersectionObserver(function (entries) {
+
+        entries.forEach(function (entry) {
+
+            if (entry.isIntersecting) {
+
+                entry.target.animate(
+                    [
+                        { opacity: 0, transform: "translateY(20px)" },
+                        { opacity: 1, transform: "translateY(0)" }
+                    ],
+                    {
+                        duration: 700,
+                        easing: "ease-out"
+                    }
+                );
+
+                observer.unobserve(entry.target);
+
+            }
+
+        });
+
+    });
+
+    sections.forEach(function (section) {
+        observer.observe(section);
+    });
+
+});
