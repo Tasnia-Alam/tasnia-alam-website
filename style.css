@@ -609,3 +609,27 @@ button:hover, .btn:hover {
     background: #E8C2AA;
     color: #233F50;
 }
+/* Publication card layout */
+
+.publication-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    max-width: 1000px;
+}
+
+.publication-card {
+    padding: 30px;
+}
+
+.publication-card h3 {
+    margin: 10px 0 15px;
+    line-height: 1.4;
+}
+
+.publication-meta {
+    color: #93634E;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
