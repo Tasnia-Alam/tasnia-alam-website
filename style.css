@@ -633,3 +633,38 @@ button:hover, .btn:hover {
     font-weight: 600;
     letter-spacing: 1px;
 }
+/* Featured teaching introduction */
+
+.section.teaching-hero {
+    background: linear-gradient(
+        125deg,
+        #192F3D,
+        #233F50,
+        #345567
+    );
+    color: #F5EFE7;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.teaching-hero h2 {
+    color: #F5EFE7;
+    font-size: clamp(36px, 4.5vw, 64px);
+    line-height: 1.2;
+    max-width: 1000px;
+}
+
+.teaching-hero p {
+    color: #F5EFE7;
+}
+
+.teaching-hero .eyebrow {
+    color: #E8C2AA;
+}
+
+@media (max-width: 600px) {
+    .section.teaching-hero {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+}
