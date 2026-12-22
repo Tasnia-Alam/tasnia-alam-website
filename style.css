@@ -550,3 +550,24 @@ footer {
     }
 
 }
+/* Smooth button hover effects */
+
+button, .btn {
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+button:hover, .btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    button, .btn {
+        transition: none;
+    }
+
+    button:hover, .btn:hover {
+        transform: none;
+    }
+}
